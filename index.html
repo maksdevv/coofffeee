@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AROMA COFFEE — Кава, що створює настрій</title>
+<meta name="description" content="AROMA COFFEE — кав'ярня зі свіжообсмаженою кавою, десертами та затишною атмосферою.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header" id="header">
+  <a href="#home" class="logo">AROMA COFFEE</a>
+  <button class="burger" id="burger" aria-label="Відкрити меню" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+  <nav class="nav" id="nav">
+    <a href="#home">Головна</a>
+    <a href="#menu">Меню</a>
+    <a href="#about">Про нас</a>
+    <a href="#gallery">Галерея</a>
+    <a href="#contacts">Контакти</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <img class="hero-img" src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=1920&q=80" alt="Чашка кави біля вікна в кав'ярні" data-fb>
+    <div class="hero-shade"></div>
+    <div class="hero-content">
+      <h1>Кава, що створює настрій</h1>
+      <p>AROMA COFFEE — це свіжообсмажені зерна, ретельно налаштована еспресо-машина та місце, де хочеться затриматися довше, ніж на одну чашку.</p>
+      <div class="hero-actions">
+        <a href="#menu" class="btn btn-primary">Переглянути меню</a>
+        <a href="#contacts" class="btn btn-ghost">Знайти нас</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="menu">
+    <div class="container">
+      <div class="section-head reveal">
+        <h2>Наше меню</h2>
+        <p>Вісім напоїв, які ми готуємо щодня. Ціни демонстраційні.</p>
+      </div>
+      <div class="menu-grid" id="menuGrid"></div>
+    </div>
+  </section>
+
+  <section class="section about" id="about">
+    <div class="container about-grid">
+      <div class="about-text reveal">
+        <h2>Про нас</h2>
+        <p>Ми вірили, що хороша кава починається задовго до чашки — із зерна. Тому працюємо з невеликими обсмажувачами, обираємо сезонні партії арабіки й щотижня оновлюємо склад зерна.</p>
+        <p>Кожен напій ми готуємо вручну: калібруємо помел щоранку, стежимо за температурою молока та часом екстракції. Без поспіху й без компромісів.</p>
+        <p>У залі — тепле світло, дерево й тиша, у якій приємно читати, працювати або просто розмовляти. Це наше уявлення про ідеальну кав'ярню.</p>
+        <ul class="facts">
+          <li><strong>100% арабіка</strong><span>зерно від перевірених обсмажувачів</span></li>
+          <li><strong>Щотижня</strong><span>нові партії та свіжий обсмажування</span></li>
+          <li><strong>Ручна робота</strong><span>кожну чашку готує бариста</span></li>
+        </ul>
+      </div>
+      <div class="about-photos reveal">
+        <img class="ph-main" src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=900&q=80" alt="Інтер'єр затишної кав'ярні" loading="lazy" data-fb>
+        <img class="ph-small" src="https://images.unsplash.com/photo-1559496417-e7f25cb247f3?auto=format&fit=crop&w=600&q=80" alt="Бариста за стійкою" loading="lazy" data-fb>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="gallery">
+    <div class="container">
+      <div class="section-head reveal">
+        <h2>Галерея</h2>
+        <p>Натисніть на фото, щоб збільшити.</p>
+      </div>
+      <div class="gallery" id="galleryGrid"></div>
+    </div>
+  </section>
+
+  <section class="section reviews">
+    <div class="container">
+      <div class="section-head reveal">
+        <h2>Відгуки гостей</h2>
+        <p>Нижче — демонстраційні приклади, а не справжні відгуки клієнтів.</p>
+      </div>
+      <div class="review-grid">
+        <blockquote class="review reveal"><p>Найкращий флет-вайт, який я пробувала в місті. Насичений, оксамитовий, без зайвої гіркоти.</p><footer>Олена, приклад відгуку</footer></blockquote>
+        <blockquote class="review reveal"><p>Приходжу сюди працювати вранці. Тихо, тепло, а капучино завжди ідеальної температури.</p><footer>Андрій, приклад відгуку</footer></blockquote>
+        <blockquote class="review reveal"><p>Матча-лате тут справжнє, не солодкий сироп. І десерти до кави підібрані зі смаком.</p><footer>Марія, приклад відгуку</footer></blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section class="section contacts" id="contacts">
+    <div class="container contacts-grid">
+      <div class="reveal">
+        <h2>Контакти</h2>
+        <p class="note">Усі дані на цій сторінці демонстраційні.</p>
+        <dl class="info">
+          <dt>Адреса</dt><dd>м. Київ, вул. Прикладна, 12 (демо)</dd>
+          <dt>Телефон</dt><dd><a href="tel:+380000000000">+38 (000) 000-00-00</a> (демо)</dd>
+          <dt>Графік роботи</dt><dd>Щодня з 08:00 до 21:00 (демо)</dd>
+        </dl>
+        <a class="btn btn-primary" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Київ+Хрещатик">Прокласти маршрут</a>
+      </div>
+      <form class="form reveal" id="contactForm" novalidate>
+        <h3>Напишіть нам</h3>
+        <label for="name">Ім'я</label>
+        <input id="name" name="name" type="text" autocomplete="name" placeholder="Ваше ім'я">
+        <span class="err" id="nameErr"></span>
+        <label for="phone">Телефон</label>
+        <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+380 00 000 00 00">
+        <span class="err" id="phoneErr"></span>
+        <label for="message">Повідомлення</label>
+        <textarea id="message" name="message" rows="4" placeholder="Чим ми можемо допомогти?"></textarea>
+        <span class="err" id="messageErr"></span>
+        <button type="submit" class="btn btn-primary">Надіслати</button>
+        <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer-grid">
+    <div>
+      <a href="#home" class="logo">AROMA COFFEE</a>
+      <p>Кава, що створює настрій.</p>
+    </div>
+    <nav class="footer-nav" aria-label="Навігація у підвалі">
+      <a href="#home">Головна</a><a href="#menu">Меню</a><a href="#about">Про нас</a><a href="#gallery">Галерея</a><a href="#contacts">Контакти</a>
+    </nav>
+    <div>
+      <p>м. Київ, вул. Прикладна, 12</p>
+      <p>+38 (000) 000-00-00</p>
+      <p>Щодня 08:00–21:00 (демо)</p>
+      <div class="social">
+        <a href="#contacts" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+        <a href="#contacts" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8V6.5c0-.7.3-1 1-1h2V2h-3c-3 0-4.5 1.8-4.5 4.3V8H7v3.5h2.5V22H14V11.5h2.7L17 8z"/></svg></a>
+        <a href="#contacts" aria-label="Telegram"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.5 3.5 2.8 10.7c-1 .4-1 1.3-.2 1.5l4.8 1.5 1.8 5.6c.2.6.4.8.9.8.4 0 .6-.2.9-.5l2.3-2.2 4.7 3.5c.9.5 1.5.2 1.7-.8l3.1-14.7c.3-1.2-.5-1.8-1.5-1.4zM9 13.3l9-5.7c.4-.3.8-.1.5.2l-7.4 6.7-.3 3.1z"/></svg></a>
+      </div>
+    </div>
+  </div>
+  <p class="copy">© 2026 AROMA COFFEE. Демонстраційний сайт.</p>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Нагору">↑</button>
+
+<div class="lightbox" id="lightbox" hidden>
+  <button class="lb-close" id="lbClose" aria-label="Закрити">×</button>
+  <img id="lbImg" alt="">
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
